@@ -2,6 +2,8 @@
 
 Uma aplicação web moderna e intuitiva projetada para ajudar usuários a monitorar sua saúde e adotar hábitos mais saudáveis através de recomendações personalizadas baseadas no IMC e objetivos individuais.
 
+### 🔗 Acesse o projeto: [https://miillerimc.netlify.app/](https://miillerimc.netlify.app/)
+
 ---
 
 ## 🚀 Funcionalidades
@@ -31,14 +33,10 @@ O projeto utiliza uma paleta de cores moderna e tipografia elegante para garanti
 
 1. Clone o repositório ou baixe os arquivos:
    ```bash
-   git clone https://github.com/seu-usuario/front_trab.git
+   git clone https://github.com/julianamiiller/miiller_imc.git
    ```
 
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Consulte o arquivo [LICENSE](LICENSE) para mais detalhes.
-
----
+   
 
 <p align="center">
   Desenvolvido com ❤️ por <strong>Juliana Miiller</strong>
